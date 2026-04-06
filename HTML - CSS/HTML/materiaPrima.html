@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kimuka - Registro de Personal</title>
+    <link rel="stylesheet" href="../CSS/materiaPrima.css"> 
+</head>
+<body class="dark-theme">
+
+    
+    <nav class="top-nav"><a href="index.html">VOLVER </a></nav>
+
+    <header class="main-header">
+        <div class="logo-principal">
+            <div class="logo-circle">
+                <img src="../img/logo kimuka.png" alt="logo Kimuka">
+            </div>
+            <h1>Kimuka - Gestion De Materia Prima </h1>
+        </div>
+        <div>
+        <button class="btn-login"><a href="RegistroDePersonal.html">Administrador</a></button>
+        <button class="btn-login"><a href="cierreSesion.html">Cerrar Sesión </a></button>
+        </div>
+    </header>
+
+    <main class="gestion-container">
+
+        <div class="toolbar">
+            <select class="filter-select" id="filtro-categoria-top">
+                <option value="todos">Todos</option>
+                <option value="telas">Telas</option>
+                <option value="cauchos">Cauchos</option>
+                <option value="cremalleras">Cremalleras</option>
+            </select>
+
+            <div >
+                <select class="filter-select" id="filtro-cantidad-top">
+                    <option value="todos">Todos</option>
+                    <option value="30">Mas de 30 metros</option>
+                    <option value="10">Mas de 15 metros </option>
+                    <option value="5">Mas de 5 metros </option>
+                </select>
+            </div>
+        
+            <div class="search-box">
+                <input type="text" id="input-busqueda" placeholder="Buscar Materia Prima">
+                <span class="search-icon">🔍</span>
+            </div>
+
+        </div>
+
+        <div class="kimukaMateriaPrima">
+            <div class="card-materia-prima" data-categoria="telas">
+                <h2>Algodon</h2>
+                <span class="badge-cantidad">20 metros </span>
+                <div>
+                    <img src="../img/productoTelaAlgodon kk .png" alt="">
+                </div>
+            </div>
+            <div class="card-materia-prima" data-categoria="telas">
+                <h2>Seda</h2>
+                <span class="badge-cantidad">10 metros </span>
+                <div>
+                <img src="../img/productoTelaSeda kk .png " alt="">
+                </div>
+            </div>
+            <div class="card-materia-prima" data-categoria="telas">
+                <h2>Lana</h2>
+                <span class="badge-cantidad">40 metros </span>
+                <div>
+                    <img src="../img/productoTelaLana kk .png" alt="">
+                </div>
+            </div>
+            <div class="card-materia-prima" data-categoria="telas">
+                <h2>Chifon</h2>
+                <span class="badge-cantidad">10 metros </span>
+                <div>
+                    <img src="../img/productoTelaChifon kk .png" alt="">
+                </div>
+            </div>
+            <div class="card-materia-prima" data-categoria="telas">
+                <h2>Poliester</h2>
+                <span class="badge-cantidad">40 metros</span>
+                <div>
+                    <img src="../img/productoTelaPoliester kk .png" alt="">
+                </div>
+            </div>
+            <div class="card-materia-prima" data-categoria="telas" >
+                <h2>Terciopelo</h2>
+                <span class="badge-cantidad">3 metros</span>
+                <div>
+                    <img src="../img/productoTelaTerciopelo kk .png" alt="">
+                </div>
+            </div>
+        </div>
+
+        <div class="container-btn-anadir">
+            <button id="btn-mostrar-form" class="btn-anadir">+ Añadir Materia Prima </button>
+        </div>
+
+        <section id="seccion-anadir-materiaPrima" class="form-anadir-pedido" style="display: none;">
+            
+            <h3>Nueva Materia Prima - Titan Sports</h3>
+            
+            <form class="grid-form-anadir" id="form-materia-prima">
+                
+                <div class="input-group">
+                    <label for="categoria-select" >Categoría de Inventario</label>
+                    <select id="categoria-select" required>
+                        <option value="" disabled selected>Seleccione una categoría</option>
+                        <optgroup label="Por Metros">
+                            <option value="telas">Telas</option>
+                            <option value="cauchos">Cauchos</option>
+                            <option value="malla">Malla</option>
+                            <option value="cinta">Cinta</option>
+                            <option value="riff">Riff</option>
+                        </optgroup>
+                        <optgroup label="Por Unidades">
+                            <option value="moldes">Moldes</option>
+                            <option value="marquillas">Marquillas</option>
+                            <option value="cremalleras">Cremalleras</option>
+                            <option value="cordones">Cordones</option>
+                            <option value="bolsas">Bolsas</option>
+                            <option value="tijeras">Tijeras</option>
+                            <option value="esferos">Esferos</option>
+                        </optgroup>
+                    </select>
+                    <select class="filter-select" id="filtro-cantidad">
+                        <option value="todos">Todos</option>
+                        <option value="30">Mas de 30 metros</option>
+                        <option value="15">Mas de 15 metros</option>
+                        <option value="5">Mas de 5 metros</option>
+                    </select>
+                </div>
+
+                <div class="input-group">
+                    <label for="nombre-material">Nombre del Material</label>
+                    <input type="text" id="nombre-material" placeholder="Ej: Cremallera reforzada" required>
+                </div>
+
+                <div class="input-group">
+                    <label id="label-cantidad" for="cantidad">Cantidad</label>
+                    <input type="number" id="cantidad" placeholder="0" required>
+                </div>
+
+                <div class="input-group">
+                    <label for="color-material">Referencia / Color</label>
+                    <input type="text" id="color-material" placeholder="Ej: Negro Mate">
+                </div>
+
+                <div class="input-group">
+                    <label for="imagen-material">Imagen del Material</label>
+                    <input type="file" id="imagen-material" accept="image/*" class="input-file">
+                    <small class="file-info">Formatos: PNG, JPG (Máx. 2MB)</small>
+                </div>
+                
+                <div class="form-buttons">
+                    <button type="button" class="btn-cancelar" id="btn-cancelar">Cancelar</button>
+                    <button type="submit" class="btn-guardar">Registrar en Inventario</button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+        <p>Información de la empresa (@ Titan Sports 2025).</p>
+        <p>Datos de contacto del área de soporte.</p>
+        <p>Enlace a manual de usuario o ayuda.</p>
+    </footer>
+
+    <script src="../JS/anadirMateriaPrima.js"></script>
+    <script src="../JS/FiltradoMateriaPrima.js"></script>
+    <script src="../JS/unidadesMetros.js"></script>
+
+</body>
+</html>

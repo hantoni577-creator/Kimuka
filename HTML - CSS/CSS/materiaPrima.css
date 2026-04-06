@@ -1,0 +1,310 @@
+/* Base */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body.dark-theme {
+    background-color: #000;
+    color: #fff;
+    font-family: 'serif', Georgia, serif;
+}
+
+.top-nav {
+    background-color: #000;
+    padding: 10px;
+    border-bottom: 1px solid #333;
+    font-size: 14px;
+    letter-spacing: 6px;
+    padding-block: 1%;
+    top: 0;
+    
+}
+.top-nav a {
+ color: #aaa;
+ text-decoration: none;
+}
+
+/* Header */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #fff;
+    padding-block: 1%;
+    padding-inline: 10%;
+    top: 0;
+    background-color: #000;
+    position: sticky;
+    z-index: 1000;
+}
+
+.content {
+padding-inline: 10%;
+padding-block: 5%;
+}
+
+.logo-principal{ display: flex; align-items: center; gap: 20px; }
+
+.logo-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.logo-circle img { width: 100%; height: 100%; object-fit: contain; }
+
+.btn-login {
+    background: #222;
+    color: #aaa;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.btn-login a {
+ color: #aaa;
+ text-decoration: none;
+}
+
+/* Barra de herramientas */
+.toolbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.filter-select {
+    background: transparent;
+    color: white;
+    border: 1px solid #555;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+.filter-select option {
+    background-color: #000;
+}
+
+.search-box {
+    border: 1px solid #555;
+    padding: 5px 15px;
+    border-radius: 5px;
+    display: flex;
+    align-items: center;
+}
+
+.search-box input {
+    background: transparent;
+    border: none;
+    color: white;
+    outline: none;
+    padding: 5px;
+}
+
+/* --- Estilos para la Cuadrícula de Materia Prima --- */
+.kimukaMateriaPrima {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.gestion-container {
+    padding-inline: 10%;
+    padding-block: 5%;
+}
+.kimukaMateriaPrima > div {
+    background-color: #222; /* Fondo oscuro para resaltar */
+    border: 1px solid #444;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, border-color 0.3s ease;
+}
+
+.kimukaMateriaPrima > div:hover {
+    transform: translateY(-10px);
+    border-color: #fff;
+}
+
+.kimukaMateriaPrima h2 {
+    font-size: 1.2rem;
+    margin-bottom: 15px;
+    color: #fff;
+    font-weight: normal;
+    letter-spacing: 1px;
+}
+
+.kimukaMateriaPrima img {
+    width: 100%;
+    height: 200px;
+    object-fit: cover; /* Asegura que la imagen no se deforme */
+    border-radius: 10px;
+    border: 1px solid #333;
+}
+.card-materia-prima img  {
+    margin-top: 10px ;
+}
+.container-btn-anadir {
+    display: flex;
+    justify-content: right;
+    padding-block: 3%;
+}
+.btn-anadir {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+/* =======================================================
+   ESTILOS FORMULARIO: AÑADIR MATERIA PRIMA
+   ======================================================= */
+
+.form-anadir-pedido {
+    background-color: #333; /* Gris oscuro del panel original */
+    padding-inline: 5%;
+    padding-block: 3%;
+    border-radius: 30px; /* Esquinas redondeadas coherentes con la tabla */
+    border: 2px solid #fff; /* Borde blanco característico */
+    margin-top: 30px;
+    color: white;
+    animation: fadeIn 0.5s ease; /* Animación de aparición */
+}
+
+.form-anadir-pedido h3 {
+    font-weight: normal;
+    font-size: 1.6rem;
+    margin-bottom: 25px;
+    text-align: center;
+    letter-spacing: 2px;
+    text-transform: uppercase;
+}
+
+/* Distribución en rejilla (Grid) */
+.grid-form-anadir {
+    display: grid;
+    grid-template-columns: 1fr 1fr; /* Dos columnas iguales */
+    gap: 20px;
+}
+
+/* Estilo de los grupos de entrada */
+.input-group {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.input-group label {
+    font-size: 0.8rem;
+    font-weight: bold;
+    color: #fff;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Inputs y Selects */
+.input-group input, 
+.input-group select {
+    background-color: #555; /* Gris de las celdas de la tabla */
+    border: 1px solid #fff;
+    border-radius: 5px;
+    padding: 12px;
+    color: white;
+    outline: none;
+    font-family: inherit;
+    transition: border-color 0.3s, background-color 0.3s;
+}
+
+.input-group input:focus, 
+.input-group select:focus {
+    border-color: #8db580; /* Resalte verde al seleccionar */
+    background-color: #444;
+}
+
+.input-group input::placeholder {
+    color: #ccc;
+}
+
+/* --- Estilo específico para los Grupos del Select (Malla, Telas, etc.) --- */
+optgroup {
+    background-color: #222; /* Fondo más oscuro para los títulos del grupo */
+    color: #d4af37; /* Dorado para resaltar "Por Metros" / "Por Unidades" */
+    font-style: normal;
+    font-weight: bold;
+}
+
+option {
+    background-color: #444;
+    color: #fff;
+}
+
+/* Botones al final del formulario */
+.form-buttons {
+    grid-column: span 2; /* Ocupa las dos columnas */
+    display: flex;
+    justify-content: flex-end;
+    gap: 15px;
+    margin-top: 15px;
+    border-top: 1px solid #555;
+    padding-top: 20px;
+}
+
+.btn-guardar {
+    background-color: #fff;
+    color: #000;
+    border: none;
+    padding: 12px 35px;
+    border-radius: 5px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-guardar:hover {
+    background-color: #8db580; /* Cambia a verde al pasar el mouse (éxito) */
+    color: #fff;
+}
+
+.btn-cancelar {
+    background-color: transparent;
+    color: #fff;
+    border: 1px solid #fff;
+    padding: 12px 35px;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-cancelar:hover {
+    background-color: rgba(229, 115, 115, 0.2); /* Rojo suave al cancelar */
+    border-color: #e57373;
+}
+
+/* Responsividad para pantallas pequeñas */
+@media (max-width: 768px) {
+    .grid-form-anadir {
+        grid-template-columns: 1fr; /* Una sola columna en móvil */
+    }
+    .form-buttons {
+        grid-column: span 1;
+        justify-content: center;
+    }
+}
+
+.main-footer {
+    margin-top: 2%;
+    text-align: center;
+    padding: 40px;
+    border-top: 1px solid #333;
+    font-size: 0.8rem;
+    color: #666;
+    border-top: 1px solid #333
+}
+
+.main-footer p {
+    margin-bottom: 10px; 
+}

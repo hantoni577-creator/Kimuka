@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kimuka - Registro de Personal</title>
+    <link rel="stylesheet" href="../CSS/gestionPedidosC.css"> 
+</head>
+<body class="dark-theme">
+
+    <nav class="top-nav"><a href="index.html">VOLVER </a></nav>
+
+    <header class="main-header">
+        <div class="logo-principal">
+            <div class="logo-circle">
+                <img src="../img/logo kimuka.png" alt="logo Kimuka">
+            </div>
+            <h1>Kimuka - Gestion De Pedidos Clientes</h1>
+        </div>
+        <div>
+            <button class="btn-login"><a href="RegistroDePersonal.html">Administrador</a></button>
+            <button class="btn-login"><a href="cerrarSesion.html">Cerrar Sesión </a></button>
+        </div>
+    </header>
+
+    <main class="gestion-container">
+
+            <div class="toolbar">
+                <select class="filter-select" id="filtro-estado">
+                    <option value="todos">Todos</option>
+                    <option value="entregado">Entregados</option>
+                    <option value="proceso">En proceso</option>
+                    <option value="cancelado">Cancelados</option>
+                </select>
+                
+                
+                <div class="search-box">
+                    <input type="text" id="input-busqueda" placeholder="Buscar Pedido ID">
+                    <span class="search-icon">🔍</span>
+                </div>
+            </div>
+        <div class="panel-gestion">
+            <table class="kimukaPedidos-table">
+                <thead>
+                    <tr>
+                        <th>Cliente</th>
+                        <th>Correo electrónico</th>
+                        <th>ID</th>
+                        <th>Fecha del pedido</th>
+                        <th>Fecha de entrega</th>
+                        <th>Entregado</th>
+                        <th>Acciones</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr class="fila-pedido" >
+                        <td>Jimena martinez</td>
+                        <td>jimenamartinez@gmail.com</td>
+                        <td>770123890</td>
+                        <td>30/02/2025</td>
+                        <td>30/02/2025</td>
+                        <td><span class="status status-success">✔</span></td>
+                        <td>
+                            <button class="btn-editar">✏️</button>
+                        </td>
+                    </tr>
+                    <tr class="fila-pedido">
+                        <td>Juan garcia</td>
+                        <td>juangarcia156@gmail.com</td>
+                        <td>487912526</td>
+                        <td>30/02/2025</td>
+                        <td>30/02/2025</td>
+                        <td><span class="status status-fail">✖</span></td>
+                        <td>
+                            <button class="btn-editar">✏️</button>
+                        </td>
+                    </tr>
+                    <tr class="fila-pedido">
+                        <td>Brayan lópez</td>
+                        <td>brayanlopez14@gmail.com</td>
+                        <td>458937669</td>
+                        <td>30/02/2025</td>
+                        <td>30/02/2025</td>
+                        <td><span class="status status-pending">..</span></td>
+                        <td>
+                            <button class="btn-editar">✏️</button>
+                        </td>
+                    </tr>
+                    <tr class="fila-pedido">
+                        <td>Daniela garzon</td>
+                        <td>danielagarzon29@gmail.com</td>
+                        <td>189634527</td>
+                        <td>30/02/2025</td>
+                        <td>30/02/2025</td>
+                        <td><span class="status status-success">✔</span></td>
+                        <td>
+                            <button class="btn-editar">✏️</button>
+                        </td>
+                    </tr>
+                    <tr class="fila-pedido">
+                        <td>David ramirez</td>
+                        <td>davidramirez47@gmail.com</td>
+                        <td>987456123</td>
+                        <td>01/03/2025</td>
+                        <td>05/03/2025</td>
+                        <td><span class="status status-pending">..</span></td>
+                        <td>
+                            <button class="btn-editar">✏️</button>
+                        </td>
+                    </tr>
+                    <tr class="fila-pedido">
+                        <td>Camila torres</td>
+                        <td>ctorres_textil@hotmail.com</td>
+                        <td>556677889</td>
+                        <td>02/03/2025</td>
+                        <td>10/03/2025</td>
+                        <td><span class="status status-fail">✖</span></td>
+                        <td>
+                            <button class="btn-editar">✏️</button>
+                        </td>
+                    </tr>
+                    <tr class="fila-pedido">
+                        <td>Mateo holguin</td>
+                        <td>mholguin@kimuka.co</td>
+                        <td>112233445</td>
+                        <td>03/03/2025</td>
+                        <td>03/03/2025</td>
+                        <td><span class="status status-success">✔</span></td>
+                        <td>
+                            <button class="btn-editar">✏️</button>
+                        </td>                
+                    </tr>
+                    <tr class="fila-pedido">
+                        <td>Sofia castro</td>
+                        <td>sofiacastro.ventas@gmail.com</td>
+                        <td>998877665</td>
+                        <td>04/03/2025</td>
+                        <td>08/03/2025</td>
+                        <td><span class="status status-pending">..</span></td>
+                        <td>
+                            <button class="btn-editar">✏️</button>
+                        </td>
+                    </tr>
+                    <tr class="fila-pedido">
+                        <td>Ricardo peña</td>
+                        <td>r.pena_titansport@outlook.com</td>
+                        <td>445566112</td>
+                        <td>05/03/2025</td>
+                        <td>05/03/2025</td>
+                        <td><span class="status status-fail">✖</span></td>
+                        <td>
+                            <button class="btn-editar">✏️</button>
+                        </td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+
+        <div class="container-btn-anadir">
+            <button id="btn-mostrar-form" class="btn-anadir">+ Añadir Nuevo Pedido</button>
+        </div>
+
+        <section id="seccion-anadir-pedido" class="form-anadir-pedido" style="display: none;">
+            <h3>Nuevo Pedido - Titan Sports</h3>
+            <form id="form-nuevo-pedido" class="grid-form-anadir">
+                <div class="input-group">
+                    <label>CLIENTE</label>
+                    <input type="text" id="nuevo-cliente" placeholder="Nombre completo" required>
+                </div>
+                <div class="input-group">
+                    <label>CORREO</label>
+                    <input type="email" id="nuevo-correo" placeholder="ejemplo@correo.com" required>
+                </div>
+                <div class="input-group">
+                    <label>ID PEDIDO</label>
+                    <input type="text" id="nuevo-id" placeholder="889900..." required>
+                </div>
+                <div class="input-group">
+                    <label>FECHA ENTREGA</label>
+                    <input type="date" id="nueva-fecha" required>
+                </div>
+                <div class="input-group">
+                    <label>ESTADO INICIAL</label>
+                    <select id="nuevo-estado" required>
+                        <option value="✔">Entregado (✔)</option>
+                        <option value=".." selected>En proceso (..)</option>
+                        <option value="✖">Cancelado (✖)</option>
+                    </select>
+                </div>
+                <div class="form-buttons">
+                    <button type="submit" class="btn-guardar">Guardar Pedido</button>
+                    <button type="button" id="btn-cancelar" class="btn-cancelar">Cancelar</button>
+                </div>
+            </form>
+        </section>
+
+    </main>
+    <footer class="main-footer">
+        <p>Información de la empresa (@ Titan Sports 2025).</p>
+        <p>Datos de contacto del área de soporte.</p>
+        <p>Enlace a manual de usuario o ayuda.</p>
+    </footer>
+
+    <script src="../JS/FiltrarPedidos.js"></script>
+    <script src="../JS/BuscarPedido.js"></script>
+    <script src="../JS/AñadirYEditarPedido.js"></script>
+</body>
+</html>

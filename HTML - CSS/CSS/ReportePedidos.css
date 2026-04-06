@@ -1,0 +1,150 @@
+/* Base */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body.dark-theme {
+    background-color: #000;
+    color: #fff;
+    font-family: 'serif', Georgia, serif;
+}
+
+.top-nav {
+    background-color: #000;
+    padding: 10px;
+    border-bottom: 1px solid #333;
+    font-size: 14px;
+    letter-spacing: 6px;
+    padding-block: 1%;
+    top: 0;
+    
+}
+.top-nav a {
+ color: #aaa;
+ text-decoration: none;
+}
+
+/* Header */
+.main-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #fff;
+    padding-block: 1%;
+    padding-inline: 10%;
+    top: 0;
+    background-color: #000;
+    position: sticky;
+    z-index: 1000;
+}
+
+.content {
+padding-inline: 10%;
+padding-block: 5%;
+}
+
+.logo-principal{ display: flex; align-items: center; gap: 20px; }
+
+.logo-circle {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    overflow: hidden;
+}
+
+.logo-circle img { width: 100%; height: 100%; object-fit: contain; }
+
+.btn-login {
+    background: #222;
+    color: #aaa;
+    border: none;
+    padding: 10px 25px;
+    border-radius: 20px;
+    cursor: pointer;
+}
+
+.btn-login a {
+ color: #aaa;
+ text-decoration: none;
+}
+h2 {
+    text-align: center;
+    margin: 3%;
+}
+
+.img-principal img  {
+width: 100%;
+height: 700px;
+object-fit: cover; 
+border-radius: 50px; 
+
+}
+.Reportes-container {
+padding-inline: 10%;
+padding-block: 5%;
+}
+
+
+.panel-gestion {
+    background-color: #000;
+    border-radius: 15px;
+    padding: 25px;
+    border: 1px solid #333;
+}
+
+/* Filtros */
+.filters-grid {
+    display: flex;
+    gap: 20px;
+    justify-content: space-around;
+    margin-bottom: 20px;
+}
+
+.filter-select {
+    background-color: transparent;
+    color: white;
+    border: 1px solid #555;
+    padding: 10px;
+    border-radius: 5px;
+    width: 30%;
+}
+.filter-select option {
+
+    background-color: #000;
+}
+
+/* Gráficos y Estadísticas */
+.chart-box {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+}
+
+
+.highlight-info h4 {
+    color: white;
+    margin-bottom: 5px;
+}
+
+.highlight-info p {
+    font-size: 1.4rem;
+    font-weight: bold;
+    margin: 0;
+}
+.chart-box {
+    width: 30%; 
+}
+.panel-gestion {
+    margin-top: 20px;
+}
+
+.main-footer {
+    padding: 40px;
+    text-align: center;
+    border-top: 1px solid #333;
+    font-size: 0.8rem;
+    color: #666;
+}
+
+.main-footer p {
+    margin-bottom: 10px; 
+}

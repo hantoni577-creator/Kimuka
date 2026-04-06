@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kimuka - Registro de Personal</title>
+    <link rel="stylesheet" href="../CSS/ReportePedidos.css"> 
+</head>
+<body class="dark-theme">
+
+    <nav class="top-nav"><a href="index.html">VOLVER </a></nav>
+
+    <header class="main-header">
+        <div class="logo-principal">
+            <div class="logo-circle">
+                <img src="../img/logo kimuka.png" alt="logo Kimuka">
+            </div>
+            <h1>Kimuka - Reporte De Pedidos </h1>
+        </div>
+        <div>
+            <button class="btn-login"><a href="RegistroDePersonal.html">Administrador</a></button>
+            <button class="btn-login"><a href="cerrarSesion.html">Cerrar Sesión </a></button>
+        </div>
+    </header>
+
+    <main class="Reportes-container">
+        <div class="img-principal">
+            <img src="../img/panelDeReportes kk  .png" alt="img reporte de pedidos">
+        </div>
+        <div class="toolbar">
+            <h2 class="table-title">Reporte de pedidos / Materiales</h2>
+        </div>
+
+        <section class="panel-gestion filters-grid">
+            <select id="filtro-mes" class="filter-select">
+                <option value="todos">Seleccionar mes</option>
+                <option value="01">Enero</option>
+                <option value="02">Febrero</option>
+                <option value="03">Marzo</option>
+            </select>
+
+            <select id="filtro-material" class="filter-select">
+                <option value="todos">Seleccionar material</option>
+                <option value="Seda">Seda</option>
+                <option value="Algodón">Algodón</option>
+                <option value="Lino">Lino</option>
+                <option value="Cuero">Cuero</option>
+            </select>
+
+            <select id="filtro-estado-reporte" class="filter-select">
+                <option value="todos">Filtrar Estado</option>
+                <option value="✔">Entregados</option>
+                <option value="✖">Cancelados</option>
+                <option value="..">En proceso</option>
+            </select>
+        </section>
+
+        <section class="panel-gestion stats-container">
+            <div class="chart-box">
+                <canvas id="graficoPedidos" ></canvas>
+                
+                <div id="info-destacada" class="highlight-info">
+                    <h4>Top Comprador</h4>
+                    <p id="mejor-cliente">Esperando filtro...</p>
+                    <small id="detalle-material"></small>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="main-footer">
+        <p>Información de la empresa (@ Titan Sports 2025).</p>
+        <p>Datos de contacto del área de soporte.</p>
+        <p>Enlace a manual de usuario o ayuda.</p>
+    </footer>
+
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="../JS/GraficoReportes.js"></script>
+</body>
+</html>
