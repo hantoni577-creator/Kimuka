@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tareas de Empleados | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="admin-tareas-empleados" data-session="ROL-001" data-title="Tareas de Empleados" data-back="dashboard-admin.html">
+
+    <main class="content-wrapper">
+        <div class="toolbar">
+            <h2 class="table-title">Tareas de Empleados</h2>
+            <p class="text-secondary">Seguimiento de las tareas e insumos asignados.</p>
+        </div>
+
+        <div class="panel-gestion">
+            <div class="filters-grid">
+                <div class="filter-cell">
+                    <label for="filtro-empleado-tareas">Empleado</label>
+                    <select id="filtro-empleado-tareas"></select>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table class="kimukaPedidos-table">
+                    <thead>
+                        <tr><th>Empleado</th><th>Insumo</th><th>Cantidad</th><th>Fecha</th><th>Estado</th><th>Acción</th></tr>
+                    </thead>
+                    <tbody id="tabla-tareas-admin"></tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

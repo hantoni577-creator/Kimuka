@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asignar Insumos | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="admin-asignar-insumos" data-session="ROL-001" data-title="Asignar Insumos" data-back="dashboard-admin.html">
+
+    <main class="content-wrapper">
+        <div class="toolbar">
+            <h2 class="table-title">Asignar Insumos</h2>
+            <p class="text-secondary">Entrega materia prima a los empleados y controla el stock.</p>
+        </div>
+
+        <div class="reporte-grid">
+            <div class="panel-gestion">
+                <h3 class="margin-b-15" style="font-weight:500;">Nueva asignación</h3>
+                <form id="form-asignacion">
+                    <div class="input-group">
+                        <label for="asignar-empleado">Empleado *</label>
+                        <select id="asignar-empleado" required></select>
+                    </div>
+                    <div class="input-group">
+                        <label for="asignar-insumo">Insumo *</label>
+                        <select id="asignar-insumo" required></select>
+                    </div>
+                    <div class="highlight-info margin-b-15">
+                        <h4>Stock disponible</h4>
+                        <p class="font-size-md" id="stock-insumo">Selecciona un insumo</p>
+                    </div>
+                    <div class="input-row">
+                        <div class="input-cell">
+                            <label for="asignar-cantidad">Cantidad *</label>
+                            <input type="number" id="asignar-cantidad" min="1" placeholder="0" required>
+                        </div>
+                        <div class="input-cell">
+                            <label for="asignar-fecha">Fecha *</label>
+                            <input type="date" id="asignar-fecha" required>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn-submit w-100 margin-t-10">Asignar Insumo</button>
+                </form>
+            </div>
+
+            <div class="panel-gestion">
+                <h3 class="margin-b-15" style="font-weight:500;">Historial de asignaciones</h3>
+                <div class="table-container">
+                    <table class="kimukaPedidos-table">
+                        <thead>
+                            <tr><th>Empleado</th><th>Insumo</th><th>Cantidad</th><th>Fecha</th><th>Estado</th></tr>
+                        </thead>
+                        <tbody id="tabla-asignaciones"></tbody>
+                    </table>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Gestión de Pedidos | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="gestion-pedidos" data-session="ROL-001" data-title="Gestión de Pedidos" data-back="dashboard-admin.html" data-action-label="Nuevo Pedido" data-action="nuevo-pedido">
+
+    <main class="content-wrapper">
+        <div class="toolbar">
+            <h2 class="table-title">Gestión de Pedidos</h2>
+            <p class="text-secondary">Registra, edita y controla los pedidos de los clientes.</p>
+        </div>
+
+        <div class="panel-gestion hidden" id="panel-form-pedido">
+            <h3 class="margin-b-20" style="font-weight:500;">Datos del pedido</h3>
+            <form id="form-pedido">
+                <input type="hidden" id="pedido-id">
+                <div class="input-row">
+                    <div class="input-cell">
+                        <label for="pedido-cliente">Cliente *</label>
+                        <select id="pedido-cliente" required></select>
+                    </div>
+                    <div class="input-cell">
+                        <label for="pedido-estado">Estado</label>
+                        <select id="pedido-estado">
+                            <option value="Pendiente">Pendiente</option>
+                            <option value="En proceso">En proceso</option>
+                            <option value="Completado">Completado</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="input-row">
+                    <div class="input-cell">
+                        <label for="pedido-fecha">Fecha del pedido *</label>
+                        <input type="date" id="pedido-fecha" required>
+                    </div>
+                    <div class="input-cell">
+                        <label for="pedido-entrega">Fecha de entrega *</label>
+                        <input type="date" id="pedido-entrega" required>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label>Productos del pedido *</label>
+                    <div id="pedido-productos"></div>
+                    <button type="button" class="btn-action margin-t-10" id="agregar-producto">+ Agregar producto</button>
+                </div>
+                <div class="container-actions-center margin-t-20">
+                    <button type="submit" class="btn-submit">Guardar Pedido</button>
+                    <button type="button" class="btn-action" id="cancelar-pedido">Cancelar</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="panel-gestion">
+            <div class="filters-grid">
+                <div class="filter-cell">
+                    <label for="buscar-pedido">Buscar pedido</label>
+                    <input type="search" id="buscar-pedido" placeholder="Orden, cliente o producto...">
+                </div>
+                <div class="filter-cell">
+                    <label for="filtro-estado-pedido">Estado</label>
+                    <select id="filtro-estado-pedido">
+                        <option value="">Todos los estados</option>
+                        <option value="Pendiente">Pendiente</option>
+                        <option value="En proceso">En proceso</option>
+                        <option value="Completado">Completado</option>
+                    </select>
+                </div>
+            </div>
+
+            <div class="table-container">
+                <table class="kimukaPedidos-table">
+                    <thead>
+                        <tr>
+                            <th>Orden</th>
+                            <th>Cliente</th>
+                            <th>Fecha pedido</th>
+                            <th>Fecha entrega</th>
+                            <th>Productos</th>
+                            <th>Estado</th>
+                            <th>Acciones</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-pedidos"></tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

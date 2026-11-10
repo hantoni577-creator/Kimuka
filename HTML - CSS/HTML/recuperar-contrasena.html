@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recuperar Contraseña | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="recuperar" data-session="none" data-back="inicio-sesion.html">
+
+    <main class="content-wrapper">
+        <div class="panel-registro max-w-550 display-block">
+            <div class="text-center">
+                <h2 class="form-title">Recuperar Contraseña</h2>
+                <p class="text-secondary margin-b-25">Ingresa tu correo y el administrador gestionará el restablecimiento.</p>
+            </div>
+            <form id="form-recuperar">
+                <div class="input-group">
+                    <label for="correo-recuperar">Correo electrónico</label>
+                    <input type="email" id="correo-recuperar" placeholder="usuario@kimuka.com" required>
+                </div>
+                <button type="submit" class="btn-submit w-100">Enviar solicitud</button>
+            </form>
+            <p class="text-center margin-t-20">
+                <a href="inicio-sesion.html" class="text-secondary font-size-sm no-text-decor">Volver al inicio de sesión</a>
+            </p>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

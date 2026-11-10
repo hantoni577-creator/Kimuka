@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Aprobar Pago | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="aprobar-pago" data-session="ROL-001" data-title="Aprobar Pago" data-back="dashboard-admin.html">
+
+    <main class="content-wrapper">
+        <div class="toolbar">
+            <h2 class="table-title">Aprobar Pago</h2>
+            <p class="text-secondary">Revisa el resumen y aprueba el pago de un empleado.</p>
+        </div>
+
+        <div class="reporte-grid">
+            <div class="panel-gestion">
+                <h3 class="margin-b-15" style="font-weight:500;">Datos del pago</h3>
+                <form id="form-aprobar">
+                    <div class="input-group">
+                        <label for="aprobar-empleado">Empleado *</label>
+                        <select id="aprobar-empleado" required></select>
+                    </div>
+                    <div class="input-group">
+                        <label for="aprobar-jornada">Jornada de referencia</label>
+                        <select id="aprobar-jornada"></select>
+                    </div>
+                    <div class="input-group">
+                        <label for="aprobar-metodo">Método de pago *</label>
+                        <select id="aprobar-metodo" required></select>
+                    </div>
+                    <div class="input-group">
+                        <label for="aprobar-monto">Monto a aprobar *</label>
+                        <input type="number" id="aprobar-monto" min="1" placeholder="0" required>
+                    </div>
+                    <button type="submit" class="btn-submit w-100 margin-t-10">Aprobar Pago</button>
+                </form>
+            </div>
+
+            <div class="panel-gestion">
+                <h3 class="margin-b-15" style="font-weight:500;">Resumen del empleado</h3>
+                <div class="highlight-info margin-b-15">
+                    <h4>Empleado</h4>
+                    <p class="font-size-md" id="resumen-empleado">—</p>
+                </div>
+                <div class="highlight-info margin-b-15">
+                    <h4>Horas completadas</h4>
+                    <p class="font-size-md" id="resumen-horas">0h 0m</p>
+                </div>
+                <div class="highlight-info">
+                    <h4>Pago estimado</h4>
+                    <p class="font-size-md" id="resumen-monto">$ 0</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

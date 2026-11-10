@@ -3,86 +3,119 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Kimuka - Gestión Interna</title>
-    <link rel="stylesheet" href="../CSS/index.css">
+    <title>Kimuka - Sistema de Gestión Interna | Titan Sports</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
 </head>
 <body class="dark-theme">
 
-    <nav class="top-nav">INICIO</nav>
-
     <header class="main-header">
-        <div class="logo-principal">
-            <div class="logo-circle">
-                <img src="../img/logo kimuka.png" alt="logo Kimuka">
+        <div class="header-container">
+            <div class="logo-principal-cell">
+                <div class="logo-principal">
+                    <span class="logo-circle"><img src="../img/logo kimuka.png" alt="Logo Kimuka"></span>
+                    <h1>Kimuka · Titan Sports</h1>
+                </div>
             </div>
-            <h1>Kimuka</h1>
+            <div class="header-actions-cell">
+                <a href="inicio-sesion.html" class="btn-login">Iniciar Sesión</a>
+            </div>
         </div>
-        <button class="btn-login"><a href="RegistroDePersonal.html">Iniciar sesión </a></button>
     </header>
 
-    <main class="content">
+    <main class="content-wrapper">
         <div class="hero-container">
-            <img src="../img/portada kk .jpg" alt="portada kimuka" class="hero-img">
+            <img src="../img/portada kk .jpg" alt="Portada Kimuka Titan Sports">
             <div class="hero-overlay">
-                <h2>Sistema de gestión interna <br> Titan Sports</h2>
+                <h2>Sistema de gestión interna <br> Titan Sports 2026</h2>
             </div>
         </div>
 
         <h2 class="section-title">Módulos del sistema</h2>
 
-        <div class="grid-modulos">
-            <section class="card">
-                <div class="card-img-wrapper">
-                    <img src="../img/inventarioDeMaterial kk .png" alt="Inventario">
-                </div>
+        <div class="card-grid">
+            <section class="panel-gestion module-card">
+                <img src="../img/inventarioDeMaterial kk .png" alt="Inventario de material">
                 <h3>Inventario de material</h3>
-                <ul class="lista-items columnas-2">
-                    <li>Telas</li><li>Malla</li>
-                    <li>Moldes</li><li>Bolsas</li>
-                    <li>Cauchos</li><li>Tijeras</li>
-                    <li>Marquillas</li><li>Cinta</li>
-                    <li>Carritos</li><li>Esferos</li>
-                    <li>Cremalleras</li><li>Marcadores</li>
+                <ul>
+                    <li>Telas y mallas</li>
+                    <li>Cauchos y cremalleras</li>
+                    <li>Marquillas y bolsas</li>
+                    <li>Control de stock mínimo</li>
                 </ul>
+                <a class="btn-action" href="materia-prima.html">Ver inventario</a>
             </section>
 
-            <section class="card">
-                <div class="card-img-wrapper">
-                    <img src="../img/Agendamiento de pedidos kk .png" alt="Pedidos">
-                </div>
+            <section class="panel-gestion module-card">
+                <img src="../img/Agendamiento de pedidos kk .png" alt="Agendamiento de pedidos">
                 <h3>Agendamiento de pedidos</h3>
-                <ul class="lista-items">
-                    <li>Día de entrega</li>
-                    <li>Datos de cliente</li>
-                    <li>Talla</li>
-                    <li>Material</li>
-                    <li>Producto</li>
-                    <li>Cantidad</li>
+                <ul>
+                    <li>Datos del cliente</li>
+                    <li>Producto y cantidad</li>
+                    <li>Fecha de entrega</li>
+                    <li>Seguimiento de estado</li>
                 </ul>
+                <a class="btn-action" href="gestion-pedidos.html">Ver pedidos</a>
             </section>
 
-            <section class="card">
-                <div class="card-img-wrapper">
-                    <img src="../img/horasDeEmpleado kk .png" alt="Horas">
-                </div>
+            <section class="panel-gestion module-card">
+                <img src="../img/horasDeEmpleado kk .png" alt="Horas de empleados">
                 <h3>Horas de empleados</h3>
-                <ul class="lista-items">
-                    <li>Cargo del trabajador</li>
-                    <li>Hora de entrada</li>
-                    <li>Hora de salida</li>
+                <ul>
+                    <li>Hora de entrada y salida</li>
+                    <li>Cálculo de horas</li>
                     <li>Pago por horas</li>
-                    <li>Recargo nocturno</li>
-                    <li>Recargo fines de semana</li>
+                    <li>Historial de jornadas</li>
                 </ul>
+                <a class="btn-action" href="registro-horas.html">Registrar horas</a>
+            </section>
+
+            <section class="panel-gestion module-card">
+                <img src="../img/registroDePersonal kk .png" alt="Registro de personal">
+                <h3>Registro de personal</h3>
+                <ul>
+                    <li>Datos del empleado</li>
+                    <li>Rol y estado</li>
+                    <li>Edición de perfiles</li>
+                    <li>Control de acceso</li>
+                </ul>
+                <a class="btn-action" href="gestion-empleados.html">Gestionar personal</a>
+            </section>
+
+            <section class="panel-gestion module-card">
+                <img src="../img/panelAdministracion kk .png" alt="Panel de administración">
+                <h3>Panel de administración</h3>
+                <ul>
+                    <li>Pagos y aprobaciones</li>
+                    <li>Asignación de insumos</li>
+                    <li>Tareas de empleados</li>
+                    <li>Moldes y categorías</li>
+                </ul>
+                <a class="btn-action" href="dashboard-admin.html">Abrir panel</a>
+            </section>
+
+            <section class="panel-gestion module-card">
+                <img src="../img/panelDeReportes kk  .png" alt="Panel de reportes">
+                <h3>Panel de reportes</h3>
+                <ul>
+                    <li>Reporte de materias primas</li>
+                    <li>Reporte de horas</li>
+                    <li>Reporte de trabajos</li>
+                    <li>Reporte de producción</li>
+                </ul>
+                <a class="btn-action" href="panel-reportes.html">Ver reportes</a>
             </section>
         </div>
     </main>
 
     <footer class="main-footer">
-        <p>Información de la empresa (@ Titan Sports 2025).</p>
+        <p>Kimuka ERP - Titan Sports © <span id="anio-actual">2026</span></p>
         <p>Datos de contacto del área de soporte.</p>
         <p>Enlace a manual de usuario o ayuda.</p>
     </footer>
 
+    <script>
+        document.getElementById('anio-actual').textContent = new Date().getFullYear();
+    </script>
 </body>
 </html>

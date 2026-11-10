@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporte de Trabajos | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="reporte-trabajos" data-session="ROL-001" data-title="Reporte de Trabajos" data-back="panel-reportes.html">
+
+    <main class="content-wrapper">
+        <div class="toolbar">
+            <h2 class="table-title">Reporte de Trabajos</h2>
+            <p class="text-secondary">Estado de las tareas asignadas a los empleados.</p>
+        </div>
+
+        <div class="panel-gestion">
+            <div class="filters-grid">
+                <div class="filter-cell">
+                    <label for="reporte-empleado-trabajos">Empleado</label>
+                    <select id="reporte-empleado-trabajos"></select>
+                </div>
+                <div class="filter-cell">
+                    <label for="reporte-estado-trabajos">Estado</label>
+                    <select id="reporte-estado-trabajos">
+                        <option value="">Todos los estados</option>
+                        <option value="Pendiente">Pendiente</option>
+                        <option value="En proceso">En proceso</option>
+                        <option value="Completado">Completado</option>
+                    </select>
+                </div>
+                <div class="filter-cell filter-cell-btn">
+                    <button type="button" class="btn-export" id="generar-trabajos">Generar reporte</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-grid margin-b-20">
+            <div class="panel-gestion highlight-info">
+                <h4>Total tareas</h4>
+                <p id="rt-total">0</p>
+            </div>
+            <div class="panel-gestion highlight-info">
+                <h4>Completadas</h4>
+                <p id="rt-completadas">0</p>
+            </div>
+            <div class="panel-gestion highlight-info">
+                <h4>Pendientes / en proceso</h4>
+                <p id="rt-pendientes">0</p>
+            </div>
+        </div>
+
+        <div class="reporte-grid">
+            <div class="panel-gestion">
+                <h3 class="margin-b-15" style="font-weight:500;">Tareas por estado</h3>
+                <div class="chart-wrapper">
+                    <canvas id="chart-trabajos-estado"></canvas>
+                </div>
+            </div>
+            <div class="panel-gestion">
+                <h3 class="margin-b-15" style="font-weight:500;">Tareas por empleado</h3>
+                <div class="chart-wrapper">
+                    <canvas id="chart-trabajos-empleado"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <div class="panel-gestion">
+            <div class="flex-row-gap-10 margin-b-15" style="justify-content:space-between;">
+                <h3 style="font-weight:500;">Detalle de trabajos</h3>
+                <button type="button" class="btn-export" id="exportar-trabajos"><span>↓</span>Exportar a Excel</button>
+            </div>
+            <div class="table-container">
+                <table class="kimukaPedidos-table">
+                    <thead>
+                        <tr><th>ID</th><th>Empleado</th><th>Insumo</th><th>Cantidad</th><th>Fecha</th><th>Estado</th></tr>
+                    </thead>
+                    <tbody id="tabla-reporte-trabajos"></tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Tareas | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="empleado-tareas" data-session="ROL-002" data-title="Mis Tareas" data-back="dashboard-empleado.html">
+
+    <main class="content-wrapper">
+        <div class="toolbar">
+            <h2 class="table-title">Mis Tareas</h2>
+            <p class="text-secondary">Consulta y actualiza el estado de tus tareas asignadas.</p>
+        </div>
+
+        <div class="card-grid margin-b-20">
+            <div class="panel-gestion highlight-info">
+                <h4>Tareas pendientes</h4>
+                <p id="tareas-pendientes">0</p>
+            </div>
+            <div class="panel-gestion highlight-info">
+                <h4>Total asignadas</h4>
+                <p id="tareas-total">0</p>
+            </div>
+        </div>
+
+        <div class="panel-gestion">
+            <h3 class="margin-b-15" style="font-weight:500;">Tareas asignadas</h3>
+            <div class="table-container">
+                <table class="kimukaPedidos-table">
+                    <thead>
+                        <tr><th>ID</th><th>Insumo</th><th>Cantidad</th><th>Fecha</th><th>Estado</th><th>Acción</th></tr>
+                    </thead>
+                    <tbody id="tabla-tareas-empleado"></tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Horas de Empleados | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="admin-horas" data-session="ROL-001" data-title="Horas de Empleados" data-back="dashboard-admin.html">
+
+    <main class="content-wrapper">
+        <div class="toolbar">
+            <h2 class="table-title">Horas de Empleados</h2>
+            <p class="text-secondary">Consulta las jornadas y el pago calculado por empleado.</p>
+        </div>
+
+        <div class="panel-gestion">
+            <div class="filters-grid">
+                <div class="filter-cell">
+                    <label for="empleado-horas">Empleado</label>
+                    <select id="empleado-horas"></select>
+                </div>
+                <div class="filter-cell">
+                    <label for="mes-horas">Mes</label>
+                    <select id="mes-horas">
+                        <option value="01">Enero</option>
+                        <option value="02">Febrero</option>
+                        <option value="03">Marzo</option>
+                        <option value="04">Abril</option>
+                        <option value="05">Mayo</option>
+                        <option value="06">Junio</option>
+                        <option value="07">Julio</option>
+                        <option value="08">Agosto</option>
+                        <option value="09">Septiembre</option>
+                        <option value="10">Octubre</option>
+                        <option value="11">Noviembre</option>
+                        <option value="12">Diciembre</option>
+                    </select>
+                </div>
+                <div class="filter-cell">
+                    <label for="anio-horas">Año</label>
+                    <select id="anio-horas">
+                        <option value="2025">2025</option>
+                        <option value="2026" selected>2026</option>
+                        <option value="2027">2027</option>
+                    </select>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-grid margin-b-20">
+            <div class="panel-gestion highlight-info">
+                <h4>Horas del periodo</h4>
+                <p id="horas-admin">0h 0m</p>
+            </div>
+            <div class="panel-gestion highlight-info">
+                <h4>Pago calculado</h4>
+                <p id="pago-admin">$ 0</p>
+            </div>
+        </div>
+
+        <div class="panel-gestion">
+            <h3 class="margin-b-15" style="font-weight:500;">Jornadas registradas</h3>
+            <div class="table-container">
+                <table class="kimukaPedidos-table">
+                    <thead>
+                        <tr>
+                            <th>Fecha</th>
+                            <th>Entrada</th>
+                            <th>Salida</th>
+                            <th>Duración</th>
+                            <th>Pago</th>
+                        </tr>
+                    </thead>
+                    <tbody id="tabla-admin-horas"></tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

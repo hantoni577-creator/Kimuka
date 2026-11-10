@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporte de Horas | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="reporte-horas" data-session="ROL-001" data-title="Reporte de Horas" data-back="panel-reportes.html">
+
+    <main class="content-wrapper">
+        <div class="toolbar">
+            <h2 class="table-title">Reporte de Horas</h2>
+            <p class="text-secondary">Horas trabajadas y pago estimado por empleado.</p>
+        </div>
+
+        <div class="panel-gestion">
+            <div class="filters-grid">
+                <div class="filter-cell">
+                    <label for="reporte-empleado-horas">Empleado</label>
+                    <select id="reporte-empleado-horas"></select>
+                </div>
+                <div class="filter-cell">
+                    <label for="reporte-mes-horas">Mes</label>
+                    <select id="reporte-mes-horas"></select>
+                </div>
+                <div class="filter-cell">
+                    <label for="reporte-anio-horas">Año</label>
+                    <select id="reporte-anio-horas">
+                        <option value="2025">2025</option>
+                        <option value="2026" selected>2026</option>
+                        <option value="2027">2027</option>
+                    </select>
+                </div>
+                <div class="filter-cell filter-cell-btn">
+                    <button type="button" class="btn-export" id="generar-horas">Generar reporte</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-grid margin-b-20">
+            <div class="panel-gestion highlight-info">
+                <h4>Horas totales</h4>
+                <p id="rh-total-horas">0h 0m</p>
+            </div>
+            <div class="panel-gestion highlight-info">
+                <h4>Pago total estimado</h4>
+                <p id="rh-total-pago">$ 0</p>
+            </div>
+            <div class="panel-gestion highlight-info">
+                <h4>Empleados con jornadas</h4>
+                <p id="rh-empleados">0</p>
+            </div>
+        </div>
+
+        <div class="panel-gestion">
+            <h3 class="margin-b-15" style="font-weight:500;">Horas trabajadas por empleado</h3>
+            <div class="chart-wrapper">
+                <canvas id="chart-horas"></canvas>
+            </div>
+        </div>
+
+        <div class="panel-gestion">
+            <div class="flex-row-gap-10 margin-b-15" style="justify-content:space-between;">
+                <h3 style="font-weight:500;">Detalle por empleado</h3>
+                <button type="button" class="btn-export" id="exportar-horas"><span>↓</span>Exportar a Excel</button>
+            </div>
+            <div class="table-container">
+                <table class="kimukaPedidos-table">
+                    <thead>
+                        <tr><th>Empleado</th><th>Jornadas</th><th>Horas</th><th>Pago estimado</th></tr>
+                    </thead>
+                    <tbody id="tabla-reporte-horas"></tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

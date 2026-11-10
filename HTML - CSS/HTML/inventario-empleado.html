@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inventario de Insumos | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="inventario-empleado" data-session="ROL-002" data-title="Inventario de Insumos" data-back="dashboard-empleado.html">
+
+    <main class="content-wrapper">
+        <div class="toolbar">
+            <h2 class="table-title">Inventario de Insumos</h2>
+            <p class="text-secondary">Consulta la disponibilidad de materia prima.</p>
+        </div>
+
+        <div class="panel-gestion">
+            <div class="filters-grid">
+                <div class="filter-cell">
+                    <label for="buscar-insumo">Buscar insumo</label>
+                    <input type="search" id="buscar-insumo" placeholder="Nombre del insumo...">
+                </div>
+                <div class="filter-cell">
+                    <label for="filtro-categoria">Categoría</label>
+                    <select id="filtro-categoria"></select>
+                </div>
+                <div class="filter-cell">
+                    <label for="filtro-unidad">Unidad</label>
+                    <select id="filtro-unidad"></select>
+                </div>
+            </div>
+        </div>
+
+        <div class="materia-prima-grid" id="lista-inventario"></div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

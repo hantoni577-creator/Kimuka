@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cierre de Jornada | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="cierre-empleado" data-session="ROL-002" data-title="Cierre de Jornada" data-back="dashboard-empleado.html">
+
+    <main class="content-wrapper">
+        <div class="panel-registro max-w-550 display-block">
+            <div class="text-center">
+                <h2 class="form-title">Cerrar Sesión</h2>
+                <p class="text-secondary">Empleado: <strong id="nombre-cierre">Empleado</strong></p>
+                <p class="text-muted font-size-sm">Hora actual: <span id="hora-cierre"></span></p>
+            </div>
+
+            <div class="highlight-info margin-t-20 margin-b-20">
+                <h4>Jornada actual</h4>
+                <p class="font-size-md" id="jornada-cierre">No hay jornada activa.</p>
+            </div>
+
+            <form id="form-cierre">
+                <p class="text-secondary text-center margin-b-20">Al cerrar sesión se registrará tu hora de salida y se finalizará la jornada.</p>
+                <div class="container-actions-center">
+                    <button type="submit" class="btn-submit">Finalizar Jornada y Salir</button>
+                    <a href="dashboard-empleado.html" class="btn-action no-text-decor">Permanecer aquí</a>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

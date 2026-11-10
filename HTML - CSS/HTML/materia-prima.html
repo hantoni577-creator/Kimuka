@@ -1,0 +1,77 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Materia Prima | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="materia-prima" data-session="ROL-001" data-title="Materia Prima" data-back="dashboard-admin.html" data-action-label="Añadir Insumo" data-action="add-insumo">
+
+    <main class="content-wrapper">
+        <div class="toolbar">
+            <h2 class="table-title">Materia Prima</h2>
+            <p class="text-secondary">Inventario de insumos y control de stock mínimo.</p>
+        </div>
+
+        <div class="panel-gestion hidden" id="panel-form-insumo">
+            <h3 class="margin-b-20" style="font-weight:500;">Nuevo insumo</h3>
+            <form id="form-insumo">
+                <div class="input-row">
+                    <div class="input-cell">
+                        <label for="insumo-nombre">Nombre del insumo *</label>
+                        <input type="text" id="insumo-nombre" placeholder="Ej. Tela Algodón" required>
+                    </div>
+                    <div class="input-cell">
+                        <label for="insumo-categoria">Categoría *</label>
+                        <select id="insumo-categoria" required></select>
+                    </div>
+                </div>
+                <div class="input-row">
+                    <div class="input-cell">
+                        <label for="insumo-unidad">Unidad de medida *</label>
+                        <select id="insumo-unidad" required></select>
+                    </div>
+                    <div class="input-cell">
+                        <label for="insumo-cantidad">Cantidad inicial *</label>
+                        <input type="number" id="insumo-cantidad" min="0" placeholder="0" required>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="insumo-descripcion">Descripción</label>
+                    <textarea id="insumo-descripcion" rows="3" placeholder="Descripción del insumo..."></textarea>
+                </div>
+                <div class="container-actions-center margin-t-20">
+                    <button type="submit" class="btn-submit">Guardar Insumo</button>
+                    <button type="button" class="btn-action" onclick="document.getElementById('form-insumo').reset();document.getElementById('panel-form-insumo').classList.add('hidden');">Cancelar</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="panel-gestion">
+            <div class="filters-grid">
+                <div class="filter-cell">
+                    <label for="buscar-insumo">Buscar insumo</label>
+                    <input type="search" id="buscar-insumo" placeholder="Nombre del insumo...">
+                </div>
+                <div class="filter-cell">
+                    <label for="filtro-categoria">Categoría</label>
+                    <select id="filtro-categoria"></select>
+                </div>
+                <div class="filter-cell">
+                    <label for="filtro-unidad">Unidad</label>
+                    <select id="filtro-unidad"></select>
+                </div>
+            </div>
+        </div>
+
+        <div class="materia-prima-grid" id="lista-insumos"></div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

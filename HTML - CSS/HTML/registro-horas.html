@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro de Horas | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="registro-horas" data-session="ROL-002" data-title="Registro de Horas" data-back="dashboard-empleado.html">
+
+    <main class="content-wrapper">
+        <div class="panel-registro max-w-550 display-block">
+            <div class="text-center">
+                <h2 class="form-title">Registrar Entrada</h2>
+                <p class="text-secondary" id="nombre-empleado">Empleado</p>
+                <p class="text-muted font-size-sm"><span id="fecha-actual"></span> · <span id="hora-actual"></span></p>
+            </div>
+
+            <div class="highlight-info margin-t-20 margin-b-20">
+                <h4>Estado de la jornada</h4>
+                <p class="font-size-md" id="estado-jornada">No tienes una jornada activa.</p>
+            </div>
+
+            <form id="form-jornada">
+                <div class="input-row">
+                    <div class="input-cell">
+                        <label for="jornada-fecha">Fecha *</label>
+                        <input type="date" id="jornada-fecha" required>
+                    </div>
+                    <div class="input-cell">
+                        <label for="jornada-hora">Hora de entrada *</label>
+                        <input type="time" id="jornada-hora" required>
+                    </div>
+                </div>
+                <button type="submit" class="btn-submit w-100 margin-t-10">Registrar Entrada</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="login" data-session="none" data-back="index.html">
+
+    <main class="content-wrapper">
+        <div class="panel-registro max-w-550 display-block">
+            <div class="text-center">
+                <img src="../img/logo kimuka.png" alt="Logo Kimuka" class="logo-img-auth margin-b-20">
+                <h2 class="form-title">Iniciar Sesión</h2>
+                <p class="text-secondary margin-b-25">Accede al sistema de gestión interno de Titan Sports.</p>
+            </div>
+
+            <form id="form-login">
+                <div class="input-group">
+                    <label for="correo">Correo electrónico</label>
+                    <input type="email" id="correo" placeholder="usuario@kimuka.com" required>
+                </div>
+                <div class="input-group">
+                    <label for="password">Contraseña</label>
+                    <input type="password" id="password" placeholder="Ingresa tu contraseña" required>
+                </div>
+                <div class="text-right margin-b-20">
+                    <a href="recuperar-contrasena.html" class="text-secondary font-size-sm no-text-decor">¿Olvidaste tu contraseña?</a>
+                </div>
+                <button type="submit" class="btn-submit w-100">Ingresar</button>
+
+                <div class="login-hint">
+                    <p class="margin-b-10"><strong>Usuarios de demostración</strong></p>
+                    <p>Administrador: <strong>admin@kimuka.com</strong> / admin123</p>
+                    <p>Empleado: <strong>carlos@kimuka.com</strong> / 123456</p>
+                    <div class="demo-buttons">
+                        <button type="button" class="btn-action" id="demo-admin">Usar admin</button>
+                        <button type="button" class="btn-action" id="demo-empleado">Usar empleado</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

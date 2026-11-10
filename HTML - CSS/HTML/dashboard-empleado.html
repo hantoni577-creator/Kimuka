@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel del Empleado | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="dashboard-empleado" data-session="ROL-002" data-title="Kimuka" data-back="index.html">
+
+    <main class="content-wrapper">
+        <div class="img-principal">
+            <img src="../img/horasDeEmpleado kk .png" alt="Panel del empleado">
+        </div>
+
+        <div class="toolbar">
+            <h2 class="table-title">Bienvenido, <span id="nombre-dashboard">Empleado</span></h2>
+            <p class="text-secondary" id="estado-jornada-dashboard">Sin jornada activa</p>
+        </div>
+
+        <div class="card-grid">
+            <section class="panel-gestion module-card">
+                <h3>Registrar horas</h3>
+                <p class="text-secondary font-size-sm">Marca tu entrada para iniciar la jornada.</p>
+                <a class="btn-action" href="registro-horas.html">Registrar entrada</a>
+            </section>
+
+            <section class="panel-gestion module-card">
+                <h3>Mis horas</h3>
+                <p class="text-secondary font-size-sm">Consulta tus jornadas y el pago estimado.</p>
+                <a class="btn-action" href="mis-horas.html">Ver mis horas</a>
+            </section>
+
+            <section class="panel-gestion module-card">
+                <h3>Inventario</h3>
+                <p class="text-secondary font-size-sm">Consulta la disponibilidad de insumos.</p>
+                <a class="btn-action" href="inventario-empleado.html">Ver inventario</a>
+            </section>
+
+            <section class="panel-gestion module-card">
+                <h3>Mis tareas</h3>
+                <p class="text-secondary font-size-sm">Revisa y actualiza las tareas asignadas.</p>
+                <a class="btn-action" href="empleado-tareas.html">Ver tareas</a>
+            </section>
+
+            <section class="panel-gestion module-card">
+                <h3>Cerrar sesión</h3>
+                <p class="text-secondary font-size-sm">Finaliza la jornada y cierra la sesión.</p>
+                <a class="btn-action" href="cierre-empleado.html">Cerrar sesión</a>
+            </section>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

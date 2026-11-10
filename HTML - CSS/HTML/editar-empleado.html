@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Editar Empleado | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="editar-empleado" data-session="ROL-001" data-title="Editar Empleado" data-back="gestion-empleados.html">
+
+    <main class="content-wrapper">
+        <div class="panel-registro">
+            <div class="form-section-cell">
+                <h2 class="form-title">Editar Empleado</h2>
+                <form id="form-editar-empleado" class="grid-form">
+                    <div class="input-row">
+                        <div class="input-cell">
+                            <label for="edit-pNombre">Primer nombre *</label>
+                            <input type="text" id="edit-pNombre" required>
+                        </div>
+                        <div class="input-cell">
+                            <label for="edit-sNombre">Segundo nombre</label>
+                            <input type="text" id="edit-sNombre">
+                        </div>
+                    </div>
+                    <div class="input-row">
+                        <div class="input-cell">
+                            <label for="edit-pApellido">Primer apellido *</label>
+                            <input type="text" id="edit-pApellido" required>
+                        </div>
+                        <div class="input-cell">
+                            <label for="edit-sApellido">Segundo apellido</label>
+                            <input type="text" id="edit-sApellido">
+                        </div>
+                    </div>
+                    <div class="input-row">
+                        <div class="input-cell">
+                            <label for="edit-correo">Correo electrónico *</label>
+                            <input type="email" id="edit-correo" required>
+                        </div>
+                        <div class="input-cell">
+                            <label for="edit-telefono">Teléfono</label>
+                            <input type="tel" id="edit-telefono">
+                        </div>
+                    </div>
+                    <div class="input-row">
+                        <div class="input-cell">
+                            <label for="edit-fechaNacimiento">Fecha de nacimiento</label>
+                            <input type="date" id="edit-fechaNacimiento">
+                        </div>
+                        <div class="input-cell">
+                            <label for="edit-genero">Género</label>
+                            <select id="edit-genero">
+                                <option value="Femenino">Femenino</option>
+                                <option value="Masculino">Masculino</option>
+                                <option value="Otro">Otro</option>
+                            </select>
+                        </div>
+                    </div>
+                    <div class="input-group">
+                        <label for="edit-direccion">Dirección</label>
+                        <input type="text" id="edit-direccion">
+                    </div>
+                    <div class="input-group">
+                        <label for="edit-password">Nueva contraseña (opcional)</label>
+                        <input type="password" id="edit-password" placeholder="Dejar en blanco para conservar la actual">
+                    </div>
+                    <div class="container-actions-center margin-t-20">
+                        <button type="submit" class="btn-submit">Guardar Cambios</button>
+                        <a href="gestion-empleados.html" class="btn-action no-text-decor">Cancelar</a>
+                    </div>
+                </form>
+            </div>
+
+            <div class="image-section-cell">
+                <div class="portrait-wrapper">
+                    <img src="../img/registroDePersonal kk .png" alt="Empleado">
+                </div>
+                <p class="avatar-preview-text" id="nombre-empleado-edit">Empleado</p>
+                <p class="text-secondary font-size-sm" id="inicial-empleado-edit">E</p>
+            </div>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

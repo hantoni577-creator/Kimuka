@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporte de Pedidos | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="reporte-pedidos" data-session="ROL-001" data-title="Reporte de Pedidos" data-back="panel-reportes.html">
+
+    <main class="content-wrapper">
+        <div class="toolbar">
+            <h2 class="table-title">Reporte de Pedidos</h2>
+            <p class="text-secondary">Consumo estimado de insumos por periodo.</p>
+        </div>
+
+        <div class="panel-gestion">
+            <div class="filters-grid">
+                <div class="filter-cell">
+                    <label for="reporte-mes">Mes</label>
+                    <select id="reporte-mes"></select>
+                </div>
+                <div class="filter-cell">
+                    <label for="reporte-anio">Año</label>
+                    <select id="reporte-anio"></select>
+                </div>
+                <div class="filter-cell">
+                    <label for="reporte-insumo">Insumo</label>
+                    <select id="reporte-insumo"></select>
+                </div>
+                <div class="filter-cell filter-cell-btn">
+                    <button type="button" class="btn-export" id="generar-reporte">Generar reporte</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-grid margin-b-20">
+            <div class="panel-gestion highlight-info">
+                <h4>Consumo total estimado</h4>
+                <p id="consumo-total">0 und.</p>
+            </div>
+            <div class="panel-gestion highlight-info">
+                <h4>Insumo más usado</h4>
+                <p class="font-size-md" id="insumo-top">—</p>
+            </div>
+        </div>
+
+        <div class="panel-gestion">
+            <h3 class="margin-b-15" style="font-weight:500;">Consumo por insumo</h3>
+            <p class="text-muted font-size-sm margin-b-15" id="periodo-reporte"></p>
+            <div class="chart-wrapper">
+                <canvas id="chart-reporte-pedidos"></canvas>
+            </div>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

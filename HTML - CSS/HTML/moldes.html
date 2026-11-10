@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Moldes | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="moldes" data-session="ROL-001" data-title="Moldes" data-back="dashboard-admin.html" data-action-label="Nuevo Molde" data-action="nuevo-molde">
+
+    <main class="content-wrapper">
+        <div class="toolbar">
+            <h2 class="table-title">Moldes</h2>
+            <p class="text-secondary">Catálogo de moldes, tallas y categorías de producción.</p>
+        </div>
+
+        <div class="panel-gestion hidden" id="panel-form-molde">
+            <h3 class="margin-b-20" style="font-weight:500;">Datos del molde</h3>
+            <form id="form-molde">
+                <input type="hidden" id="molde-id">
+                <div class="input-row">
+                    <div class="input-cell">
+                        <label for="molde-nombre">Nombre del molde *</label>
+                        <input type="text" id="molde-nombre" placeholder="Ej. Camiseta Deportiva" required>
+                    </div>
+                    <div class="input-cell">
+                        <label for="molde-categoria">Categoría *</label>
+                        <select id="molde-categoria" required></select>
+                    </div>
+                </div>
+                <div class="input-row">
+                    <div class="input-cell">
+                        <label for="molde-genero">Género</label>
+                        <select id="molde-genero">
+                            <option value="Unisex">Unisex</option>
+                            <option value="Femenino">Femenino</option>
+                            <option value="Masculino">Masculino</option>
+                        </select>
+                    </div>
+                    <div class="input-cell">
+                        <label for="molde-tallas-extra">Tallas adicionales</label>
+                        <input type="text" id="molde-tallas-extra" placeholder="Ej. 16, 18, XXXL (separadas por coma)">
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label>Tallas disponibles *</label>
+                    <div class="flex-row-gap-10" style="justify-content:flex-start;flex-wrap:wrap;">
+                        <label class="text-secondary font-size-md"><input type="checkbox" class="molde-talla" value="S" style="width:auto;"> S</label>
+                        <label class="text-secondary font-size-md"><input type="checkbox" class="molde-talla" value="M" style="width:auto;"> M</label>
+                        <label class="text-secondary font-size-md"><input type="checkbox" class="molde-talla" value="L" style="width:auto;"> L</label>
+                        <label class="text-secondary font-size-md"><input type="checkbox" class="molde-talla" value="XL" style="width:auto;"> XL</label>
+                        <label class="text-secondary font-size-md"><input type="checkbox" class="molde-talla" value="XXL" style="width:auto;"> XXL</label>
+                        <label class="text-secondary font-size-md"><input type="checkbox" class="molde-talla" value="6" style="width:auto;"> 6</label>
+                        <label class="text-secondary font-size-md"><input type="checkbox" class="molde-talla" value="8" style="width:auto;"> 8</label>
+                        <label class="text-secondary font-size-md"><input type="checkbox" class="molde-talla" value="10" style="width:auto;"> 10</label>
+                        <label class="text-secondary font-size-md"><input type="checkbox" class="molde-talla" value="12" style="width:auto;"> 12</label>
+                        <label class="text-secondary font-size-md"><input type="checkbox" class="molde-talla" value="14" style="width:auto;"> 14</label>
+                    </div>
+                </div>
+                <div class="input-group">
+                    <label for="molde-descripcion">Descripción</label>
+                    <textarea id="molde-descripcion" rows="2" placeholder="Descripción del molde..."></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="molde-indicaciones">Indicaciones de corte</label>
+                    <textarea id="molde-indicaciones" rows="2" placeholder="Indicaciones para producción..."></textarea>
+                </div>
+                <div class="input-group">
+                    <label for="molde-imagen-file">Imagen de referencia</label>
+                    <input type="file" id="molde-imagen-file" class="input-file" accept="image/*">
+                    <img id="molde-preview-img" alt="Vista previa del molde" style="display:none;max-width:220px;border-radius:10px;margin-top:12px;border:1px solid var(--border-color);">
+                </div>
+                <div class="container-actions-center margin-t-20">
+                    <button type="submit" class="btn-submit">Guardar Molde</button>
+                    <button type="button" class="btn-action" id="cancelar-molde">Cancelar</button>
+                </div>
+            </form>
+        </div>
+
+        <div class="panel-gestion">
+            <div class="filters-grid">
+                <div class="filter-cell">
+                    <label for="buscar-molde">Buscar molde</label>
+                    <input type="search" id="buscar-molde" placeholder="Nombre del molde...">
+                </div>
+                <div class="filter-cell">
+                    <label for="filtro-categoria-molde">Categoría</label>
+                    <select id="filtro-categoria-molde"></select>
+                </div>
+            </div>
+        </div>
+
+        <div class="materia-prima-grid margin-b-20" id="lista-moldes"></div>
+
+        <div class="panel-gestion">
+            <h3 class="margin-b-15" style="font-weight:500;">Categorías de moldes</h3>
+            <div class="reporte-grid">
+                <form id="form-categoria-molde">
+                    <div class="input-group">
+                        <label for="categoria-molde-nombre">Nueva categoría</label>
+                        <input type="text" id="categoria-molde-nombre" placeholder="Ej. Chaquetas" required>
+                    </div>
+                    <button type="submit" class="btn-submit">Agregar Categoría</button>
+                </form>
+                <div id="lista-categorias-molde"></div>
+            </div>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>

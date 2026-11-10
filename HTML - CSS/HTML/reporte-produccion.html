@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Reporte de Producción | Kimuka</title>
+    <link rel="icon" type="image/png" href="../img/logo kimuka.png">
+    <link rel="stylesheet" href="../CSS/estilos.css">
+</head>
+<body class="dark-theme" data-page="reporte-produccion" data-session="ROL-001" data-title="Reporte de Producción" data-back="panel-reportes.html">
+
+    <main class="content-wrapper">
+        <div class="toolbar">
+            <h2 class="table-title">Reporte de Producción</h2>
+            <p class="text-secondary">Pedidos, unidades producidas y estado de producción.</p>
+        </div>
+
+        <div class="panel-gestion">
+            <div class="filters-grid">
+                <div class="filter-cell">
+                    <label for="reporte-mes-produccion">Mes</label>
+                    <select id="reporte-mes-produccion"></select>
+                </div>
+                <div class="filter-cell">
+                    <label for="reporte-anio-produccion">Año</label>
+                    <select id="reporte-anio-produccion">
+                        <option value="2025">2025</option>
+                        <option value="2026" selected>2026</option>
+                        <option value="2027">2027</option>
+                    </select>
+                </div>
+                <div class="filter-cell filter-cell-btn">
+                    <button type="button" class="btn-export" id="generar-produccion">Generar reporte</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="card-grid margin-b-20">
+            <div class="panel-gestion highlight-info">
+                <h4>Pedidos</h4>
+                <p id="rp-pedidos">0</p>
+            </div>
+            <div class="panel-gestion highlight-info">
+                <h4>Unidades</h4>
+                <p id="rp-unidades">0</p>
+            </div>
+            <div class="panel-gestion highlight-info">
+                <h4>Completados</h4>
+                <p id="rp-completados">0</p>
+            </div>
+            <div class="panel-gestion highlight-info">
+                <h4>En proceso / pendientes</h4>
+                <p id="rp-proceso">0</p>
+            </div>
+        </div>
+
+        <div class="reporte-grid">
+            <div class="panel-gestion">
+                <h3 class="margin-b-15" style="font-weight:500;">Pedidos por estado</h3>
+                <div class="chart-wrapper">
+                    <canvas id="chart-produccion-estado"></canvas>
+                </div>
+            </div>
+            <div class="panel-gestion">
+                <h3 class="margin-b-15" style="font-weight:500;">Unidades por producto</h3>
+                <div class="chart-wrapper">
+                    <canvas id="chart-produccion-producto"></canvas>
+                </div>
+            </div>
+        </div>
+
+        <div class="panel-gestion">
+            <div class="flex-row-gap-10 margin-b-15" style="justify-content:space-between;">
+                <h3 style="font-weight:500;">Detalle de producción</h3>
+                <button type="button" class="btn-export" id="exportar-produccion"><span>↓</span>Exportar a Excel</button>
+            </div>
+            <div class="table-container">
+                <table class="kimukaPedidos-table">
+                    <thead>
+                        <tr><th>Orden</th><th>Cliente</th><th>Fecha</th><th>Productos</th><th>Unidades</th><th>Estado</th></tr>
+                    </thead>
+                    <tbody id="tabla-reporte-produccion"></tbody>
+                </table>
+            </div>
+        </div>
+    </main>
+
+    <script src="../JS/datos.js"></script>
+    <script src="../JS/app.js"></script>
+    <script src="../JS/paginas.js"></script>
+    <script src="../JS/reportes.js"></script>
+</body>
+</html>
